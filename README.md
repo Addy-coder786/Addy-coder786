@@ -10,9 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Addy-coder786">
-    <img src="https://komarev.com/ghpvc/?username=Addy-coder786&label=Profile%20Views&color=blue&style=flat" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Addy-coder786&label=Profile%20Views&color=blue&style=flat" />
   <img src="https://img.shields.io/badge/Hackathons-19%2B-orange?style=flat" />
   <img src="https://img.shields.io/badge/Team-Bit%20Flare-blueviolet?style=flat" />
 </p>
@@ -31,62 +29,6 @@
 ### 💡 My Developer Philosophy
 
 I believe in learning by building, solving real-world problems, and transforming ideas into practical solutions. I enjoy working at the intersection of software engineering, AI, and innovation.
-
----
-
-## 🧠 Featured Projects
-
-### 💳 RupeeWave — Banking Backend
-
-A banking backend project focused on building structured financial application services and database-driven functionality.
-
-**Highlights**
-
-- Backend architecture for a banking application.
-- Structured API development.
-- PostgreSQL database integration.
-- Supabase integration and database migrations.
-- Organized backend project structure.
-- Deployed application backend/services.
-
-🔗 **Live:** https://rupeewave.vercel.app
-
-📂 **Repository:** https://github.com/Addy-coder786?tab=repositories
-
----
-
-### 🏍️ PillionPal — Ride-Sharing Backend
-
-A ride-sharing backend project focused on structured APIs and PostgreSQL-powered backend development.
-
-**Highlights**
-
-- Backend architecture for a ride-sharing application.
-- Structured API architecture.
-- PostgreSQL-powered database integration.
-- Organized backend services.
-- Deployed backend application.
-
-🔗 **Live:** https://pillionpal-api.onrender.com
-
-📂 **Repository:** https://github.com/Addy-coder786?tab=repositories
-
----
-
-### 🚀 Team Bit Flare — Engineering & Innovation
-
-Founder and team leader of Team Bit Flare, a technical collective focused on building innovative software products, AI-powered applications, and real-world engineering solutions.
-
-**Focus Areas**
-
-- AI/ML-powered applications.
-- Full-stack product development.
-- Rapid prototyping and hackathon engineering.
-- Scalable backend architecture.
-- Real-world problem-solving.
-- Product development and innovation.
-
-**Mission:** Transforming complex problem statements into deployable, market-ready products.
 
 ---
 
