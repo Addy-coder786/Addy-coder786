@@ -1,21 +1,248 @@
-# 💫 About Me:
-🔭 **I’m currently working on:** AI-powered applications, full-stack products, and real-world engineering solutions through Team Bit Flare.<br><br>👯 **I’m looking to collaborate on:** Open-source projects, AI/ML applications, innovative hackathon ideas, and impactful software products.<br><br>🤝 **I’m looking for help with:** System design, scalable backend architecture, cloud infrastructure, and production-level AI deployment.<br><br>🌱 **I’m currently learning:** Advanced Machine Learning, Generative AI, System Design, and scalable application development.<br><br>💬 **Ask me about:** Full-Stack Development, Python, React, Node.js, AI/ML, hackathons, and turning ideas into working products.<br><br>⚡ **Fun fact:** I don't go on trips; I go on hackathons! 🚀 19 hackathons, countless ideas, and one goal — building something impactful.
 
+<h1 align="center">Hi 👋, I'm SHAIKH ADNAN</h1>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/adnxn._03) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/SHAIKH ADNAN) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adnan2005t@gmail.com) 
+<h3 align="center">
+  Full-Stack Developer | AI/ML Enthusiast | Hackathon Builder | Founder of Team Bit Flare
+</h3>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=flat&logo=web3.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=flat&logo=three.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=flat&logo=dribbble&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat&logo=adobe&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat&logo=Twilio&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=flat&logo=Raspberry-Pi) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=flat&logo=testing-library&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Addy-coder786&theme=vue&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Addy-coder786&theme=vue&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Addy-coder786&theme=vue&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <em>Turning innovative ideas into scalable, impactful, real-world products.</em>
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
+<p align="center">
+  <a href="https://github.com/Addy-coder786">
+    <img src="https://komarev.com/ghpvc/?username=Addy-coder786&label=Profile%20Views&color=blue&style=flat" />
+  </a>
+  <img src="https://img.shields.io/badge/Hackathons-19%2B-orange?style=flat" />
+  <img src="https://img.shields.io/badge/Team-Bit%20Flare-blueviolet?style=flat" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Addy-coder786&icon=1&color=3)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 About Me
+
+- 🔭 **Currently working on:** AI-powered applications, full-stack products, and real-world engineering solutions through Team Bit Flare.
+- 👯 **Looking to collaborate on:** Open-source projects, AI/ML applications, innovative hackathon ideas, and impactful software products.
+- 🤝 **Looking for help with:** System design, scalable backend architecture, cloud infrastructure, and production-level AI deployment.
+- 🌱 **Currently learning:** Advanced Machine Learning, Generative AI, System Design, and scalable application development.
+- 💬 **Ask me about:** Full-Stack Development, Python, React, Node.js, AI/ML, hackathons, and turning ideas into working products.
+- ⚡ **Fun fact:** I don't go on trips; I go on hackathons! 🚀 19 hackathons, countless ideas, and one goal — building something impactful.
+
+### 💡 My Developer Philosophy
+
+I believe in learning by building, solving real-world problems, and transforming ideas into practical solutions. I enjoy working at the intersection of software engineering, AI, and innovation.
+
+---
+
+## 🧠 Featured Projects
+
+### 💳 RupeeWave — Banking Backend
+
+A banking backend project focused on building structured financial application services and database-driven functionality.
+
+**Highlights**
+
+- Backend architecture for a banking application.
+- Structured API development.
+- PostgreSQL database integration.
+- Supabase integration and database migrations.
+- Organized backend project structure.
+- Deployed application backend/services.
+
+🔗 **Live:** https://rupeewave.vercel.app
+
+📂 **Repository:** https://github.com/Addy-coder786?tab=repositories
+
+---
+
+### 🏍️ PillionPal — Ride-Sharing Backend
+
+A ride-sharing backend project focused on structured APIs and PostgreSQL-powered backend development.
+
+**Highlights**
+
+- Backend architecture for a ride-sharing application.
+- Structured API architecture.
+- PostgreSQL-powered database integration.
+- Organized backend services.
+- Deployed backend application.
+
+🔗 **Live:** https://pillionpal-api.onrender.com
+
+📂 **Repository:** https://github.com/Addy-coder786?tab=repositories
+
+---
+
+### 🚀 Team Bit Flare — Engineering & Innovation
+
+Founder and team leader of Team Bit Flare, a technical collective focused on building innovative software products, AI-powered applications, and real-world engineering solutions.
+
+**Focus Areas**
+
+- AI/ML-powered applications.
+- Full-stack product development.
+- Rapid prototyping and hackathon engineering.
+- Scalable backend architecture.
+- Real-world problem-solving.
+- Product development and innovation.
+
+**Mission:** Transforming complex problem statements into deployable, market-ready products.
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,php,html" />
+</p>
+
+### 🎨 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,js,ts,tailwind,vite,threejs" />
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,php" />
+</p>
+
+### 🗄️ Databases & Backend Services
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,firebase,supabase,postgres" />
+</p>
+
+### ☁️ Cloud & Deployment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cloudflare,vercel,netlify,firebase" />
+</p>
+
+- Render
+- Apache
+
+### 🤖 AI, Machine Learning & Data Science
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn,numpy,pandas" />
+</p>
+
+- Matplotlib
+- SciPy
+
+### 🔧 DevOps & Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,npm,vscode" />
+</p>
+
+- Testing Library
+- JWT
+- Socket.IO
+
+### 🔌 Hardware & IoT
+
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
+</p>
+
+### 🌐 Blockchain & Web3
+
+- Web3.js
+
+### 🎨 UI/UX & Creative Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,canva" />
+</p>
+
+- Dribbble
+- Adobe Creative Tools
+
+### 📡 Other Tools & Services
+
+- Twilio
+- Notion
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=Addy-coder786&theme=vue&hide_border=false&include_all_commits=false&count_private=false" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=Addy-coder786&theme=vue&hide_border=false" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Addy-coder786&theme=vue&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
+</p>
+
+---
+
+## 🏆 Hackathons & Innovation
+
+<p align="center">
+  <img src="https://img.shields.io/badge/19%2B-Hackathons-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Team-Bit%20Flare-blueviolet?style=for-the-badge" />
+</p>
+
+I enjoy competitive engineering environments where ideas are transformed into working prototypes and practical solutions.
+
+From brainstorming problem statements to developing functional products, hackathons have been a major part of my learning and engineering journey.
+
+**My approach:**
+- Identify real-world problems.
+- Design practical and scalable solutions.
+- Build functional prototypes.
+- Collaborate with talented developers.
+- Turn innovative ideas into impactful products.
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Addy-coder786">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/SHAIKH%20ADNAN">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://instagram.com/adnxn._03">
+    <img src="https://skillicons.dev/icons?i=instagram" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:adnan2005t@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>📧 Email:</strong> adnan2005t@gmail.com
+</p>
+
+<p align="center">
+  <em>Building. Breaking. Learning. Innovating. Repeating. 🚀</em>
+</p>
+
+---
+
+## ✍️ Random Developer Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Addy-coder786&icon=1&color=3" />
+</p>
+
+<h3 align="center">⚡ Engineering the Future, One Build at a Time.</h3>
